@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111111">
+<title>Flash App</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;background:#111;color:#fff;font-family:system-ui,sans-serif;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:40px;padding:24px}
+section{width:100%;max-width:420px;text-align:center}
+h2{margin:0 0 16px;padding:16px;background:#fff;color:#000;font-size:22px}
+button{width:140px;height:56px;border:0;border-radius:28px;background:#333;color:#fff;font:bold 18px system-ui,sans-serif;cursor:pointer}
+button[aria-pressed="true"]{background:#2e7d32}
+button:focus-visible{outline:3px solid #fc0}
+#install{background:#fc0;color:#000;width:auto;padding:0 24px}
+.row{display:flex;gap:12px;justify-content:center;align-items:center;margin-bottom:16px}
+.row button{width:64px}
+output{min-width:72px;font:bold 22px system-ui,sans-serif}
+label{display:grid;gap:4px;font-size:14px}
+input,select{font-size:18px;padding:10px;border-radius:8px;border:1px solid #888;background:#fff;color:#000}
+#status{margin:12px auto 0}
+[hidden]{display:none!important}
+p{margin:0;max-width:420px;text-align:center;color:#bbb}
+body.lit{background:#fff;color:#000}
+body.lit p,body.lit label,body.lit output{color:#000}
+</style>
+</head>
+<body>
+<section><h2>FLASH</h2><button id="flash" aria-pressed="false">OFF</button></section>
+<section><h2>FLASH KELAP-KELIP</h2><button id="blink" aria-pressed="false">OFF</button></section>
+<section><h2>VOLUME SUARA</h2><div class="row"><button id="down" aria-label="Turunkan volume">−</button><output id="vol">50%</output><button id="up" aria-label="Naikkan volume">+</button></div></section>
+<section><h2>GETAR</h2><button id="getar" aria-pressed="false">OFF</button></section>
+<section><h2>ALARM</h2>
+<div class="row"><input type="date" id="date" aria-label="Tanggal"></div>
+<div class="row"><label>Jam<select id="h"></select></label><label>Menit<select id="m"></select></label><label>Detik<select id="s"></select></label></div>
+<button id="alarm" aria-pressed="false">OFF</button>
+<p id="status" role="status">Biarkan aplikasi terbuka dan layar menyala sampai alarm berbunyi.</p></section>
+<p id="info" role="status"></p>
+<button id="install" hidden>Install aplikasi</button>
+<script src="app.js"></script>
+</body>
+</html>

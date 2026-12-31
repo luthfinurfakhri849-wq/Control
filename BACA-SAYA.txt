@@ -1,0 +1,14 @@
+FLASH APP (versi web)
+
+Cara online:
+1. Ekstrak ZIP ini.
+2. Upload isi folder ke hosting HTTPS, misalnya Netlify Drop (app.netlify.com/drop), Vercel, atau GitHub Pages.
+3. Buka alamatnya di HP.
+
+Cara install:
+- Android (Chrome): tekan "Install aplikasi", atau menu titik tiga > Tambahkan ke layar utama.
+- iPhone (Safari): tombol Bagikan > Tambah ke Layar Utama.
+
+Catatan:
+- Kamera dan install tidak berjalan jika index.html hanya dibuka dari file manager.
+- Senter asli bergantung pada dukungan browser dan HP. Jika tidak didukung, layar menyala putih.
